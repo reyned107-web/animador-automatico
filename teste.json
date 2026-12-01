@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-01T16:45:16",
+ "quando": "2026-12-01T21:16:13",
  "google": "ok",
- "cloudflare": "erro: HTTP 401: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\"}],\"messages\":[],\"result\":null}\n",
+ "cloudflare": "erro: HTTP 403: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\",\"documentation_url\":\"https://developers.cloudflare.com/api/resources/ai/subresources/models/methods/list\"}],\"messages\":[],\"result\":null}\n",
  "instagram": "faltando"
 }
